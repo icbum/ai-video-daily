@@ -1,0 +1,9 @@
+.DS_Store
+.env
+.env.*
+cookies/
+*.json
+!package.json
+!tsconfig.json
+.config/
+.cache/
